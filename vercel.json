@@ -1,0 +1,14 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/login", "destination": "/index.html" },
+    { "source": "/ganti-password", "destination": "/index.html" },
+    { "source": "/tempat", "destination": "/index.html" },
+    { "source": "/transaksi", "destination": "/index.html" },
+    { "source": "/laporan", "destination": "/index.html" },
+    { "source": "/pengaturan", "destination": "/index.html" },
+    { "source": "/pengaturan/pengguna", "destination": "/index.html" }
+  ]
+}
